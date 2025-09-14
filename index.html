@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sparky Homework Helper – Competitive Comparison</title>
+  <meta name="description" content="Visual competitive comparison matrix for Sparky Homework Helper vs. leading edtech products." />
+  <meta property="og:title" content="Sparky Homework Helper – Competitive Comparison" />
+  <meta property="og:description" content="Visual matrix comparing features, pricing, and safety across popular homework helpers." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ff6ea9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#ff6ea9;        /* brand accent */
+      --blue:#69b3ff;        /* baby blue */
+      --yellow:#ffd166;      /* soft yellow */
+      --ink:#111827;         /* near-black */
+      --slate:#4b5563;       /* body text */
+      --bg:#fffdfc;          /* warm white */
+      --card:#ffffff;        /* card bg */
+      --muted:#f6f7fb;      /* table stripes */
+      --ring:rgba(17,24,39,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      color:var(--ink);
+      background:linear-gradient(180deg, #fff6fa 0%, #f7fbff 60%, #fffce8 100%);
+      min-height:100dvh;
+    }
+    .wrap{max-width:1100px;margin:auto;padding:40px 20px}
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;border-radius:14px;
+      background: conic-gradient(from 0deg, var(--pink), var(--yellow), var(--blue), var(--pink));
+      box-shadow:0 10px 24px rgba(255,110,169,.35), inset 0 0 0 6px #fff;
+    }
+    h1{font-family:Poppins,Inter,sans-serif;font-weight:700;letter-spacing:-.5px;margin:0;font-size:clamp(24px,3.2vw,36px)}
+    .tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--ring);padding:8px 12px;border-radius:999px;color:var(--slate);font-size:14px}
+    .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;font-weight:600;font-size:12px}
+    .pill.pink{background:rgba(255,110,169,.12);color:#b72264}
+    .pill.blue{background:rgba(105,179,255,.16);color:#0b63c7}
+    .pill.yellow{background:rgba(255,209,102,.2);color:#8a5a00}
+
+    .hero{
+      background:linear-gradient(135deg, rgba(255,110,169,.10), rgba(105,179,255,.10) 60%, rgba(255,209,102,.10));
+      border:1px solid var(--ring);border-radius:20px;padding:22px;margin:16px 0 28px;
+      display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between
+    }
+    .hero p{margin:0;color:var(--slate)}
+
+    .grid{
+      display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr 1fr 1fr;gap:0;border-radius:16px;overflow:auto;border:1px solid var(--ring);background:#fff
+    }
+    .cell{padding:14px 12px;border-bottom:1px solid #eef0f5;font-size:14px;line-height:1.45}
+    .head{position:sticky;top:0;background:linear-gradient(#fff,#fff);z-index:2;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#6b7280;border-bottom:2px solid #e5e7eb}
+    .brand-col{display:flex;align-items:center;gap:10px}
+    .brand-col .dot{width:10px;height:10px;border-radius:50%}
+    .spark{background:linear-gradient(135deg, var(--pink), var(--blue)) !important}
+    .khan{background:#10b981}.prod{background:#8b5cf6}.photo{background:#f59e0b}.socr{background:#3b82f6}.brain{background:#ef4444}
+
+    .sparkly{background:linear-gradient(180deg, rgba(255,110,169,.06), rgba(105,179,255,.06));}
+    .tick{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+
+    .legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+
+    .notes{margin-top:18px;color:#6b7280;font-size:13px}
+    .notes strong{color:#374151}
+
+    .footer{margin:32px 0 10px;color:#6b7280;font-size:12px;text-align:center}
+
+    /* Mobile */
+    @media (max-width: 860px){
+      .grid{display:block}
+      .row{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid #eef0f5}
+      .row .cell:nth-child(odd){background:var(--muted)}
+      .head{position:static}
+      .only-desktop{display:none}
+    }
+
+    /* Print */
+    @media print{
+      body{background:#fff}
+      .hero, .footer{box-shadow:none}
+      .wrap{padding:8mm}
+      header .tag{border:1pt solid #bbb}
+      .grid{break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Sparky Homework Helper – Competitive Comparison</h1>
+          <div class="legend" aria-label="color legend">
+            <span class="pill pink">Kid‑friendly</span>
+            <span class="pill blue">Parent dashboard</span>
+            <span class="pill yellow">Trust & safety</span>
+          </div>
+        </div>
+      </div>
+      <span class="tag">Last updated <span id="updated">—</span></span>
+    </header>
+
+    <section class="hero">
+      <p><strong>Why this matters:</strong> Parents want tools that are <em>supportive for kids</em> and <em>useful for parents</em>. Sparky uniquely combines AI homework help, emotional encouragement, and parent insights.</p>
+      <div>
+        <span class="pill pink">AI + Encouragement</span>
+        <span class="pill blue">Parent Insights</span>
+        <span class="pill yellow">Child‑Safe</span>
+      </div>
+    </section>
+
+    <!-- Comparison Grid -->
+    <div class="grid" role="table" aria-label="Competitive comparison matrix">
+      <div class="cell head">Product</div>
+      <div class="cell head">Target Age</div>
+      <div class="cell head">Core Features</div>
+      <div class="cell head">Subjects</div>
+      <div class="cell head">Parent Tools</div>
+      <div class="cell head">Pricing</div>
+
+      <!-- Sparky -->
+      <div class="cell brand-col sparkly"><span class="dot spark"></span><strong>Sparky Homework Helper</strong></div>
+      <div class="cell sparkly">Primary–Middle</div>
+      <div class="cell sparkly">AI homework help + emotional support</div>
+      <div class="cell sparkly">Math, Reading, Writing</div>
+      <div class="cell sparkly"><span class="tick">✔ Parent insights & dashboard</span></div>
+      <div class="cell sparkly">Freemium (TBD)</div>
+
+      <!-- Khan -->
+      <div class="cell brand-col"><span class="dot khan"></span>Khan Academy Kids</div>
+      <div class="cell">2–7 yrs</div>
+      <div class="cell">Structured lessons, videos</div>
+      <div class="cell">Math, Reading, Early skills</div>
+      <div class="cell">Limited</div>
+      <div class="cell">Free</div>
+
+      <!-- Prodigy -->
+      <div class="cell brand-col"><span class="dot prod"></span>Prodigy (Math/English)</div>
+      <div class="cell">6–12 yrs</div>
+      <div class="cell">Gamified quests</div>
+      <div class="cell">Math, English</div>
+      <div class="cell">Basic reports</div>
+      <div class="cell">Freemium</div>
+
+      <!-- Photomath -->
+      <div class="cell brand-col"><span class="dot photo"></span>Photomath</div>
+      <div class="cell">Upper Primary–HS</div>
+      <div class="cell">Camera math solver; step‑by‑step</div>
+      <div class="cell">Math only</div>
+      <div class="cell">None</div>
+      <div class="cell">Freemium</div>
+
+      <!-- Socratic -->
+      <div class="cell brand-col"><span class="dot socr"></span>Socratic (Google)</div>
+      <div class="cell">10+ yrs</div>
+      <div class="cell">AI explanations + search</div>
+      <div class="cell">Broad (STEM + more)</div>
+      <div class="cell">None</div>
+      <div class="cell">Free</div>
+
+      <!-- Brainly -->
+      <div class="cell brand-col"><span class="dot brain"></span>Brainly</div>
+      <div class="cell">12+ yrs</div>
+      <div class="cell">Community Q&A + AI</div>
+      <div class="cell">Broad</div>
+      <div class="cell">None</div>
+      <div class="cell">Freemium</div>
+    </div>
+
+    <div class="notes">
+      <p><strong>Notes:</strong> This is a directional comparison for positioning and messaging. Logos and brand names used for comparative reference only. Pricing/features may change over time.</p>
+    </div>
+
+    <div class="footer">© <span id="year"></span> Sparky Homework Helper • Made for parents & educators</div>
+  </div>
+
+  <script>
+    // Stamp update time & year
+    const now = new Date();
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Australia/Sydney';
+    try {
+      document.getElementById('updated').textContent = new Intl.DateTimeFormat('en-AU', {
+        year:'numeric', month:'short', day:'numeric', hour:'2-digit', minute:'2-digit', timeZone: tz
+      }).format(now);
+    } catch(e){ document.getElementById('updated').textContent = now.toLocaleString(); }
+    document.getElementById('year').textContent = now.getFullYear();
+  </script>
+</body>
+</html>
